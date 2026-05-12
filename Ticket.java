@@ -47,21 +47,9 @@ public class Ticket implements Displayable{
     @Override
     public String toString() {
         return "TicketId=" + ticketId + ", TicketLevel=" + ticketLevel + ", TicketPrice=" + ticketPrice ; }
-
-   
-
-
-     
-    
-    
-    
      @Override
        public  void displayInfo(){
        System.out.println("Details of Ticket[ " + "Ticket ID: " + ticketId + "| Ticket Level: " + ticketLevel + "| Ticket Price: " + ticketPrice + " ]" );
        
        }
-
-    
-    
-    
 }
